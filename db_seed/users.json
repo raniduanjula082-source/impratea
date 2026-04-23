@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Admin",
+    "email": "admin@impratea.com",
+    "password": "$2a$10$TqyYJq8b1j48n.0yG51I.e7xSUnnCId71sHk8BwT70GjQxW.lKxVy",
+    "role": "ADMIN",
+    "_class": "com.esellingtea.model.User"
+  },
+  {
+    "name": "John Customer",
+    "email": "john@example.com",
+    "password": "$2a$10$TqyYJq8b1j48n.0yG51I.e7xSUnnCId71sHk8BwT70GjQxW.lKxVy",
+    "role": "USER",
+    "_class": "com.esellingtea.model.User"
+  }
+]

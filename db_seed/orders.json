@@ -1,0 +1,25 @@
+[
+  {
+    "userId": "replace-with-actual-user-id-from-users-json",
+    "items": [
+      {
+        "productId": "replace-with-actual-product-id",
+        "name": "Zen Green Tea",
+        "price": 5.99,
+        "quantity": 2
+      },
+      {
+        "productId": "replace-with-actual-product-id",
+        "name": "Passion Herbal",
+        "price": 5.99,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 17.97,
+    "status": "PENDING",
+    "orderDate": {
+      "$date": "2026-04-23T10:00:00Z"
+    },
+    "_class": "com.esellingtea.model.Order"
+  }
+]

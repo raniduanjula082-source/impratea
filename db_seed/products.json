@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Zen Green Tea",
+    "description": "Lemongrass & spearmint. A refreshing blend.",
+    "price": 5.99,
+    "imageUrl": "https://images.unsplash.com/photo-1627492275512-421714bca117?w=500",
+    "category": "green",
+    "stock": 50,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "China Green Tips",
+    "description": "Crisp, clean traditional spring-harvested green tea.",
+    "price": 6.49,
+    "imageUrl": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=500",
+    "category": "green",
+    "stock": 40,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Matcha Mate Grapefruit",
+    "description": "Earthy green tea blended with yerba mate and bright grapefruit.",
+    "price": 7.99,
+    "imageUrl": "https://images.unsplash.com/photo-1582793988951-9aed550cbe10?w=500",
+    "category": "green",
+    "stock": 25,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Awake English Breakfast",
+    "description": "Bold and malty black tea to kickstart your day.",
+    "price": 6.49,
+    "imageUrl": "https://images.unsplash.com/photo-1563725515320-eb41295dbcb6?w=500",
+    "category": "black",
+    "stock": 30,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Chai Classic",
+    "description": "Black tea heavily spiced with cinnamon, cardamom, and ginger.",
+    "price": 6.99,
+    "imageUrl": "https://images.unsplash.com/photo-1549888834-3ec93abae044?w=500",
+    "category": "black",
+    "stock": 40,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Earl Grey",
+    "description": "Aromatic black tea boldly blended with bergamot essence.",
+    "price": 5.99,
+    "imageUrl": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=500",
+    "category": "black",
+    "stock": 50,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Passion Herbal",
+    "description": "Hibiscus, orange peel, and rose hips. Completely caffeine-free.",
+    "price": 5.99,
+    "imageUrl": "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?w=500",
+    "category": "herbal",
+    "stock": 100,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Sweet Wild Orange",
+    "description": "A tangy, juicy herbal infusion of orange peel and lemongrass.",
+    "price": 5.49,
+    "imageUrl": "https://images.unsplash.com/photo-1522012111753-48b0a9db5d4a?w=500",
+    "category": "herbal",
+    "stock": 80,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Refresh Mint",
+    "description": "An exhilarating blend of spearmint, peppermint, and a hint of tarragon.",
+    "price": 6.99,
+    "imageUrl": "https://images.unsplash.com/photo-1556910115-fcf44fbf8d13?w=500",
+    "category": "herbal",
+    "stock": 60,
+    "_class": "com.esellingtea.model.Product"
+  },
+  {
+    "name": "Calm Chamomile",
+    "description": "A soothing herbal blend of chamomile blossoms, rose petals, and soothing herbs.",
+    "price": 5.99,
+    "imageUrl": "https://images.unsplash.com/photo-1571167448203-d232bedb0244?w=500",
+    "category": "herbal",
+    "stock": 45,
+    "_class": "com.esellingtea.model.Product"
+  }
+]
